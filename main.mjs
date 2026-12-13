@@ -1,0 +1,1 @@
+import{readFileSync as R,readdirSync as D,writeFileSync as W}from"fs";for(let f of D("/input"))W("/output/"+f.slice(0,-3)+".out",R("/input/"+f,"utf8").trim().split(/\s+/).slice(1).map(s=>s.replace(/(.)\1*/g,m=>m.length+m[0])).join("\n")+"\n")
